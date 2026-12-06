@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Brand Palette: Sage Green, Warm Beige, Soft Lavender, Dusty Rose, Champagne Gold */
+  --color-beige-50: #faf8f4;
+  --color-beige-100: #f4efe6;
+  --color-beige-200: #e9e0d2;
+  --color-beige-300: #d8cbb8;
+
+  --color-sage-50: #f2f5f2;
+  --color-sage-100: #e3e9e3;
+  --color-sage-300: #a5b5a6;
+  --color-sage-500: #667968;
+  --color-sage-700: #465548;
+  --color-sage-900: #29332b;
+
+  --color-lavender-50: #f6f4f9;
+  --color-lavender-100: #eae5f1;
+  --color-lavender-300: #c3b7d4;
+  --color-lavender-500: #87789c;
+
+  --color-rose-50: #faf4f4;
+  --color-rose-100: #f1e3e4;
+  --color-rose-300: #d4b2b5;
+  --color-rose-500: #9f7176;
+
+  --color-gold-100: #f5efe2;
+  --color-gold-300: #dfcfaf;
+  --color-gold-500: #bfa473;
+  --color-gold-700: #8f774a;
+
+  --color-ink-900: #1e231f;
+  --color-ink-700: #3d443e;
+  --color-ink-500: #616862;
+  --color-ink-400: #868c86;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf8f4;
+    color: #1e231f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf8f4;
+    color: #1e231f;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: #e3e9e3;
+    color: #1e231f;
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-reveal {
+  animation: pageReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+/* Offset anchor targets for sticky navbar */
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-page-reveal,
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-fade-up-delay-3 {
+    animation: none;
+  }
+  .reveal-box {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
