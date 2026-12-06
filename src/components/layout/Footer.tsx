@@ -118,6 +118,11 @@ export function Footer() {
                   Corporate
                 </Link>
               </li>
+              <li>
+                <Link href="/portal" className="text-gold-300 hover:text-beige-50">
+                  Role Demo Portals
+                </Link>
+              </li>
             </ul>
           </div>
 
