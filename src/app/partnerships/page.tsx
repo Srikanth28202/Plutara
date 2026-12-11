@@ -9,74 +9,193 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 export const metadata: Metadata = {
   title: "Partnerships",
   description:
-    "Partner with PLUTARA across gyms and fitness centres, schools and colleges, corporate organisations, and wellness professionals.",
+    "Explore wellness partnerships with PLUTARA for gyms and fitness centres, schools and colleges, corporate organisations, and qualified wellness professionals.",
 };
 
 const PARTNERSHIP_ANCHORS = [
+  { label: "Why Partner", href: "#why-partner" },
   { label: "Gyms & Fitness Centres", href: "#gyms-fitness" },
   { label: "Schools & Colleges", href: "#schools-colleges" },
   { label: "Corporate Organisations", href: "#corporate-organisations" },
   { label: "Wellness Professionals", href: "#wellness-professionals" },
+  { label: "How It Works", href: "#how-partnerships-work" },
+  { label: "Benefits", href: "#partnership-benefits" },
 ];
 
-const PARTNERSHIP_TRACKS = [
+interface PartnershipTrack {
+  id: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  surface: "ivory" | "lavender" | "sage" | "rose";
+  tone: "sage" | "beige" | "lavender" | "rose";
+  imageSrc: string;
+  imageAlt: string;
+  summary: string;
+  detail: string;
+  scopeHeading: string;
+  deliverables: string[];
+  ctaLabel: string;
+}
+
+const PARTNERSHIP_TRACKS: PartnershipTrack[] = [
   {
     id: "gyms-fitness",
-    eyebrow: "Track 01 · Studio & Movement Partners",
+    eyebrow: "01 · Gyms & Fitness Centres",
     title: "Gyms & Fitness Centres",
-    surface: "ivory" as const,
-    tone: "sage" as const,
+    subtitle: "Extending physical training into whole-person care.",
+    surface: "ivory",
+    tone: "sage",
     imageSrc: "/images/pillar-move.jpg",
+    imageAlt:
+      "Sunlit movement studio with oak flooring and cotton mat representing gym and studio collaborations",
     summary:
-      "[Placeholder description — Collaborate with PLUTARA to bring breathwork, recovery, mindfulness, and holistic nutrition workshops into physical training environments.]",
+      "Many people step into a gym to get stronger, yet still struggle with consistency, recovery, stress or everyday nutrition outside their workout hours.",
+    detail:
+      "PLUTARA aims to partner with gyms and fitness studios to complement physical training with online mindfulness, nutrition awareness, guided yoga and lifestyle habit programmes.",
+    scopeHeading: "Collaboration Opportunities",
     deliverables: [
-      "[Co-branded workshops & recovery series placeholder]",
-      "[Member mindfulness & mobility modules placeholder]",
-      "[Seasonal studio collaborations placeholder]",
+      "Joint 21-day wellness challenges designed for existing studio members",
+      "Online mindfulness, breathwork and recovery sessions to pair with training",
+      "Practical nutrition awareness and healthy-habit workshops",
+      "Co-hosted community events focused on balanced everyday living",
     ],
+    ctaLabel: "Collaborate as a Fitness Space",
   },
   {
     id: "schools-colleges",
-    eyebrow: "Track 02 · Educational Institutions",
+    eyebrow: "02 · Schools & Colleges",
     title: "Schools & Colleges",
-    surface: "lavender" as const,
-    tone: "lavender" as const,
+    subtitle: "Supporting students and educators beyond academic goals.",
+    surface: "lavender",
+    tone: "lavender",
+    imageSrc: "/images/student-wellness.jpg",
+    imageAlt:
+      "Calm wooden study desk with linen notebook, green tea and exercise mat for student and faculty wellbeing",
     summary:
-      "[Placeholder description — Age-tailored holistic programmes supporting emotional regulation, focus, movement, and healthy routines for students and educators.]",
+      "Students today navigate academic expectations, digital distraction and changing routines, often with few practical spaces to pause or build steady lifestyle habits.",
+    detail:
+      "Through thoughtful, age-appropriate sessions, PLUTARA hopes to collaborate with schools and colleges to support student wellbeing alongside dedicated workshops for teaching staff.",
+    scopeHeading: "Campus Wellbeing Initiatives",
     deliverables: [
-      "[Student resilience & exam-calm series placeholder]",
-      "[Kids mindfulness & movement sessions placeholder]",
-      "[Faculty wellbeing workshops placeholder]",
+      "Student stress-management, focus and emotional awareness workshops",
+      "Accessible home fitness, yoga and posture routines for young people",
+      "Habit-building challenges encouraging better sleep and daily balance",
+      "Dedicated mindfulness and recharge sessions for teachers and faculty",
     ],
+    ctaLabel: "Enquire for Your Institution",
   },
   {
     id: "corporate-organisations",
-    eyebrow: "Track 03 · Workplace Wellbeing",
+    eyebrow: "03 · Corporate Organisations",
     title: "Corporate Organisations",
-    surface: "sage" as const,
-    tone: "beige" as const,
-    imageSrc: "/images/community-gathering.jpg",
+    subtitle: "Encouraging healthier rhythms across modern workdays.",
+    surface: "sage",
+    tone: "beige",
+    imageSrc: "/images/corporate-wellness.jpg",
+    imageAlt:
+      "Sunlit oak workspace with natural sage greenery representing corporate wellbeing programmes",
     summary:
-      "[Placeholder description — International workplace programmes crafted for distributed and in-office teams seeking sustainable clarity, focus, and restorative habits.]",
+      "Long hours at desks, back-to-back meetings and constant deadlines can quietly wear down energy and focus across teams.",
+    detail:
+      "PLUTARA aims to work alongside forward-looking organisations to introduce practical online wellbeing programmes that fit comfortably into the working week for hybrid, remote and office teams.",
+    scopeHeading: "Workplace Wellbeing Initiatives",
     deliverables: [
-      "[Leadership & team breathwork sessions placeholder]",
-      "[Quarterly holistic wellbeing calendars placeholder]",
-      "[Custom employee resource access placeholder]",
+      "Live online movement, desk-mobility and guided yoga breaks",
+      "Stress-management and mindful pause sessions for busy teams",
+      "Interactive workshops on nutrition awareness and sustainable routines",
+      "Team-wide 21-day wellness challenges to encourage shared motivation",
     ],
+    ctaLabel: "Explore Corporate Programmes",
   },
   {
     id: "wellness-professionals",
-    eyebrow: "Track 04 · Practitioner Collective",
+    eyebrow: "04 · Wellness Professionals",
     title: "Wellness Professionals",
-    surface: "rose" as const,
-    tone: "rose" as const,
+    subtitle: "Building a thoughtful collective around shared values.",
+    surface: "rose",
+    tone: "rose",
+    imageSrc: "/images/community-gathering.jpg",
+    imageAlt:
+      "Sunlit sanctuary table set for collaboration with wellness practitioners and mentors",
     summary:
-      "[Placeholder description — An open invitation to independent teachers, nutritionists, somatic practitioners, and therapists aligned with PLUTARA's ethos.]",
+      "Meaningful guidance comes from people who listen well and care deeply about responsible, human-centred practice.",
+    detail:
+      "We welcome conversations with independent fitness trainers, yoga instructors, nutrition professionals and qualified mental health practitioners interested in co-creating accessible online experiences.",
+    scopeHeading: "Opportunities for Practitioners",
     deliverables: [
-      "[Guest facilitator & workshop opportunities placeholder]",
-      "[Collaborative curriculum development placeholder]",
-      "[International practitioner network placeholder]",
+      "Leading live group sessions, challenges or weekend workshops",
+      "Mentoring individuals on personal fitness, mindfulness or habit goals",
+      "Contributing thoughtful educational articles and wellness guides",
+      "Collaborating across disciplines within a supportive practitioner network",
     ],
+    ctaLabel: "Connect as a Practitioner",
+  },
+];
+
+const PARTNERSHIP_STEPS = [
+  {
+    step: "01",
+    title: "Introduction",
+    description:
+      "Reach out through our partnership enquiry form with a brief note about your organisation, studio or practice.",
+  },
+  {
+    step: "02",
+    title: "Discussion",
+    description:
+      "We meet for an open conversation to understand your community, daily realities, schedule and wellbeing priorities.",
+  },
+  {
+    step: "03",
+    title: "Programme Planning",
+    description:
+      "Together, we outline an online format—such as workshops, challenges or ongoing sessions—that fits naturally.",
+  },
+  {
+    step: "04",
+    title: "Collaboration",
+    description:
+      "Sessions and activities are introduced with clear communication, thoughtful facilitation and welcoming participation.",
+  },
+  {
+    step: "05",
+    title: "Feedback & Continuity",
+    description:
+      "We listen to participant reflections and refine future sessions so the partnership stays relevant and supportive.",
+  },
+];
+
+const PARTNERSHIP_BENEFITS = [
+  {
+    title: "A Connected Whole-Person Approach",
+    description:
+      "Bring physical fitness, mental wellbeing, yoga, mindfulness and nutrition awareness together under one thoughtful experience.",
+  },
+  {
+    title: "Flexible Online Delivery",
+    description:
+      "Live virtual sessions and workshops make participation straightforward across locations, campuses and remote teams.",
+  },
+  {
+    title: "Designed Around Everyday Life",
+    description:
+      "Our focus stays practical and realistic—helping people build steady habits rather than short-lived extremes.",
+  },
+  {
+    title: "Tailored to Your Community",
+    description:
+      "Whether welcoming students, studio members or colleagues, collaborations are shaped around the people taking part.",
+  },
+  {
+    title: "Responsible & Human Guidance",
+    description:
+      "We prioritise clear scope, respectful communication and partnerships grounded in empathy and integrity.",
+  },
+  {
+    title: "Shared Growth & Momentum",
+    description:
+      "Group activities and 21-day challenges foster encouragement and connection that keep people engaged over time.",
   },
 ];
 
@@ -84,15 +203,63 @@ export default function PartnershipsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Partnerships"
-        title="Collaborative wellbeing for spaces, campuses, and teams."
-        description="[Page overview placeholder — PLUTARA partners with forward-thinking organisations and practitioners to extend holistic care beyond individual sessions.]"
+        eyebrow="PLUTARA · Wellness Beyond Limits."
+        title="Bringing holistic wellness into the spaces where people live, learn and work."
+        description="Wellness shouldn't sit apart from daily life. PLUTARA collaborates with fitness centres, educational institutions, workplaces and wellness professionals to make everyday wellbeing easier to reach."
         anchors={PARTNERSHIP_ANCHORS}
-        primaryCta={{ label: "Partner With Us", href: "/contact#partner-with-us" }}
-        secondaryCta={{ label: "Explore Programmes", href: "/programmes" }}
+        primaryCta={{
+          label: "Partner With Us",
+          href: "/contact#partner-with-us",
+        }}
+        secondaryCta={{ label: "Explore Our Programmes", href: "/programmes" }}
         surface="beige"
       />
 
+      {/* 1. PARTNERSHIPS INTRODUCTION */}
+      <Section
+        id="why-partner"
+        surface="sage"
+        eyebrow="Why Collaborate"
+        title="Wellness grows stronger when organisations and practitioners work together."
+      >
+        <Reveal>
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center">
+            <div className="lg:col-span-7 space-y-5 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
+              <p>
+                Real habits are shaped by our everyday surroundings—the gyms we
+                visit, the schools and colleges where we study, the workplaces
+                where we spend our days, and the professionals we trust for
+                guidance.
+              </p>
+              <p>
+                PLUTARA was created around a straightforward belief: wellness
+                should fit into everyday life. By collaborating with
+                organisations and independent practitioners, we aim to extend
+                online fitness, mental wellbeing, nutrition awareness, yoga and
+                mindfulness into communities in practical, welcoming ways.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="rounded-3xl border border-sage-300/60 bg-beige-50/90 p-7 sm:p-8 space-y-4">
+                <span className="block text-[11px] font-medium uppercase tracking-[0.2em] text-gold-700">
+                  Shared Intention
+                </span>
+                <p className="font-display text-2xl leading-snug text-ink-900">
+                  Thoughtful online wellbeing experiences built around real
+                  schedules, real people and sustainable habits.
+                </p>
+                <p className="text-sm text-ink-500 font-light">
+                  Open to conversations with international studios, institutions,
+                  employers and qualified specialists.
+                </p>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+      </Section>
+
+      {/* 2–5. FOUR PARTNERSHIP CATEGORIES */}
       {PARTNERSHIP_TRACKS.map((track, idx) => (
         <Section
           key={track.id}
@@ -102,7 +269,7 @@ export default function PartnershipsPage() {
           title={track.title}
         >
           <Reveal>
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14 items-center">
               <div
                 className={`lg:col-span-5 ${
                   idx % 2 === 1 ? "lg:order-2" : "lg:order-1"
@@ -110,7 +277,7 @@ export default function PartnershipsPage() {
               >
                 <MediaFrame
                   src={track.imageSrc}
-                  alt={`${track.title} Placeholder`}
+                  alt={track.imageAlt}
                   aspect="landscape"
                   tone={track.tone}
                 />
@@ -121,19 +288,27 @@ export default function PartnershipsPage() {
                   idx % 2 === 1 ? "lg:order-1" : "lg:order-2"
                 }`}
               >
+                <p className="font-display text-2xl italic text-sage-700">
+                  {track.subtitle}
+                </p>
+
                 <p className="text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
                   {track.summary}
                 </p>
 
-                <div className="rounded-2xl border border-beige-300/80 bg-white/75 p-6">
-                  <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-gold-700 mb-3">
-                    Collaboration Scope Placeholders
+                <p className="text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
+                  {track.detail}
+                </p>
+
+                <div className="rounded-2xl border border-beige-300/80 bg-white/80 p-6">
+                  <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-gold-700 mb-3.5">
+                    {track.scopeHeading}
                   </span>
-                  <ul className="space-y-2.5 text-sm text-ink-700 font-light">
+                  <ul className="space-y-2.5 text-sm sm:text-[15px] text-ink-700 font-light">
                     {track.deliverables.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
                         <span
-                          className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sage-700"
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage-700"
                           aria-hidden="true"
                         />
                         <span>{item}</span>
@@ -143,8 +318,12 @@ export default function PartnershipsPage() {
                 </div>
 
                 <div className="pt-2">
-                  <Button href="/contact#partner-with-us" variant="primary" withArrow>
-                    Enquire About {track.title}
+                  <Button
+                    href="/contact#partner-with-us"
+                    variant="primary"
+                    withArrow
+                  >
+                    {track.ctaLabel}
                   </Button>
                 </div>
               </div>
@@ -153,8 +332,72 @@ export default function PartnershipsPage() {
         </Section>
       ))}
 
-      <CtaBanner />
+      {/* 6. HOW PARTNERSHIPS WORK */}
+      <Section
+        id="how-partnerships-work"
+        surface="beige"
+        eyebrow="How Partnerships Work"
+        title="A clear, collaborative process from first conversation to ongoing care."
+        subtitle="Every partnership begins by listening carefully to what your community actually needs."
+      >
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          {PARTNERSHIP_STEPS.map((item, idx) => (
+            <Reveal key={item.step} delayMs={idx * 65}>
+              <article className="flex h-full flex-col justify-between rounded-2xl border border-beige-300/90 bg-beige-50/90 p-6">
+                <div>
+                  <span className="font-display text-3xl font-light text-gold-700">
+                    {item.step}
+                  </span>
+                  <h3 className="mt-3 font-display text-2xl font-normal text-ink-900">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-ink-600 font-light">
+                    {item.description}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </Section>
+
+      {/* 7. BENEFITS OF PARTNERING WITH PLUTARA */}
+      <Section
+        id="partnership-benefits"
+        surface="ivory"
+        eyebrow="Why PLUTARA"
+        title="Benefits of partnering with PLUTARA."
+        subtitle="Built around clarity, accessibility and genuine respect for the people taking part."
+      >
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {PARTNERSHIP_BENEFITS.map((benefit, idx) => (
+            <Reveal key={benefit.title} delayMs={(idx % 3) * 70}>
+              <article className="flex h-full flex-col justify-between rounded-2xl border border-beige-300/80 bg-white/80 p-6 sm:p-7 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/70">
+                <div>
+                  <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-sage-700">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="mt-2 font-display text-2xl font-normal text-ink-900">
+                    {benefit.title}
+                  </h3>
+                  <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-ink-600 font-light">
+                    {benefit.description}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </Section>
+
+      {/* 8. PARTNERSHIP ENQUIRY CALL TO ACTION */}
+      <CtaBanner
+        eyebrow="Partner With PLUTARA"
+        title="Start a conversation about collaborating together."
+        description="Whether you represent a gym, school, college, corporate team or practice as a qualified wellness professional, we would love to hear what you are looking to build."
+        primaryCta={{ label: "Partner With Us", href: "/contact#partner-with-us" }}
+        secondaryCta={{ label: "Explore Our Programmes", href: "/programmes" }}
+      />
     </>
   );
 }
-

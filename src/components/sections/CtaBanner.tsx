@@ -6,6 +6,8 @@ interface CtaBannerProps {
   eyebrow?: string;
   title?: string;
   description?: string;
+  primaryCta?: { label: string; href: string };
+  secondaryCta?: { label: string; href: string };
 }
 
 export function CtaBanner({
@@ -13,6 +15,8 @@ export function CtaBanner({
   eyebrow = "PLUTARA – Wellness Beyond Limits.",
   title = "Your wellness journey can start today.",
   description = "You don't need a perfect routine or a big transformation to get started. Sometimes, one small decision is enough. Explore the programmes, find what feels right and take your first step towards a healthier, more balanced lifestyle.",
+  primaryCta = { label: "Explore Our Programmes", href: "/programmes" },
+  secondaryCta = { label: "Get in Touch", href: "/contact" },
 }: CtaBannerProps) {
   return (
     <section
@@ -39,11 +43,11 @@ export function CtaBanner({
             </p>
 
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
-              <Button href="/programmes" variant="primary" size="lg" withArrow>
-                Explore Our Programmes
+              <Button href={primaryCta.href} variant="primary" size="lg" withArrow>
+                {primaryCta.label}
               </Button>
-              <Button href="/contact" variant="outline" size="lg">
-                Get in Touch
+              <Button href={secondaryCta.href} variant="outline" size="lg">
+                {secondaryCta.label}
               </Button>
             </div>
           </div>
