@@ -175,7 +175,7 @@ export default function HomePage() {
               <div className="animate-fade-up inline-flex items-center gap-2.5 mb-6">
                 <span className="h-px w-8 bg-gold-500" aria-hidden="true" />
                 <span className="text-[11px] font-medium uppercase tracking-[0.24em] text-gold-700">
-                  PLUTARA · Holistic Wellness
+                  PLUTARA · Wellness Beyond Limits.
                 </span>
               </div>
 

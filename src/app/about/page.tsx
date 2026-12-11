@@ -9,7 +9,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover PLUTARA's story, vision, mission, philosophy, founder's note from Amulya Divakar, and core values.",
+    "PLUTARA — Wellness Beyond Limits. Explore our story, vision, mission, philosophy, founder's note from Amulya Divakar, and values.",
 };
 
 const ABOUT_ANCHORS = [
@@ -23,105 +23,151 @@ const ABOUT_ANCHORS = [
 ];
 
 const MISSION_AIMS = [
-  "Encourage healthier lifestyles through accessible fitness and wellness programmes.",
-  "Promote mental wellbeing and mindfulness.",
-  "Make nutrition and healthy habits easier to understand.",
-  "Create dedicated wellness experiences for women, children and students.",
-  "Introduce wellness initiatives into educational institutions and workplaces.",
-  "Collaborate with passionate professionals to create meaningful experiences.",
+  "Make physical fitness and mental wellbeing part of everyday routines.",
+  "Encourage healthier eating and mindful lifestyle choices.",
+  "Provide guidance that respects individual needs and goals.",
+  "Create opportunities for children, students and women to prioritise their wellbeing.",
+  "Help organisations encourage healthier and more balanced working environments.",
+  "Build communities where people motivate and support one another.",
 ];
 
-const PHILOSOPHY_PRINCIPLES = [
+const WELLNESS_DIMENSIONS = [
+  {
+    title: "Mental Wellness",
+    description:
+      "A healthier relationship with your thoughts and emotions through mindfulness, meditation, stress-management practices and personal wellbeing guidance.",
+    tone: "bg-lavender-50/85 border-lavender-200/80",
+  },
+  {
+    title: "Physical Fitness",
+    description:
+      "Movement that fits your lifestyle, including personal training, guided workouts and fitness programmes designed around individual goals.",
+    tone: "bg-sage-50/85 border-sage-200/80",
+  },
+  {
+    title: "Nutrition",
+    description:
+      "Developing a better understanding of food, balanced eating and everyday nutritional choices that support overall wellbeing.",
+    tone: "bg-rose-50/85 border-rose-200/80",
+  },
+  {
+    title: "Yoga & Mindfulness",
+    description:
+      "Making space to slow down through yoga, breathing exercises, meditation and mindful living practices.",
+    tone: "bg-beige-100/85 border-beige-300/80",
+  },
+  {
+    title: "Lifestyle Development",
+    description:
+      "Building everyday habits, healthier routines, self-awareness and personal growth that create lasting positive changes.",
+    tone: "bg-gold-100/45 border-gold-300/80",
+  },
+];
+
+const PHILOSOPHY_BELIEFS = [
   {
     number: "01",
-    title: "WELLNESS IS HOLISTIC",
+    title: "Wellness is connected.",
     description:
-      "Taking care of the mind and body together creates a more balanced approach to living.",
+      "The way we move, eat, think, sleep and interact with others all influence how we feel.",
   },
   {
     number: "02",
-    title: "SMALL STEPS MATTER",
+    title: "Progress matters more than perfection.",
     description:
-      "Lasting change often begins with simple habits repeated consistently.",
+      "You don't need to change everything overnight. Small, consistent efforts can make a meaningful difference.",
   },
   {
     number: "03",
-    title: "EVERY JOURNEY IS DIFFERENT",
+    title: "Your journey is your own.",
     description:
-      "There is no single routine or definition of wellness that works for everyone.",
+      "Your goals, lifestyle and circumstances deserve an approach that feels right for you.",
   },
   {
     number: "04",
-    title: "GROWTH HAPPENS TOGETHER",
+    title: "People grow better together.",
     description:
-      "A supportive environment can make the journey more meaningful.",
+      "Encouragement, shared experiences and supportive communities can make healthy habits easier to maintain.",
   },
   {
     number: "05",
-    title: "WELLNESS SHOULD BE ACCESSIBLE",
+    title: "Wellness should fit real life.",
     description:
-      "Everyone deserves the opportunity to understand and prioritise their wellbeing.",
+      "Healthy living should feel practical and achievable, not like another responsibility.",
   },
 ];
 
-const TEAM_PLACEHOLDERS = [
+const TEAM_NETWORK = [
   {
-    role: "Fitness & Movement",
+    role: "Fitness trainers and movement instructors.",
     tone: "sage" as const,
   },
   {
-    role: "Yoga & Mindfulness",
+    role: "Yoga and mindfulness practitioners.",
     tone: "lavender" as const,
   },
   {
-    role: "Nutrition Awareness",
+    role: "Qualified nutrition professionals.",
     tone: "rose" as const,
   },
   {
-    role: "Mental Wellbeing & Mentorship",
+    role: "Mental health professionals.",
     tone: "beige" as const,
+  },
+  {
+    role: "Wellness mentors and programme facilitators.",
+    tone: "sage" as const,
+  },
+  {
+    role: "Community and programme coordinators.",
+    tone: "lavender" as const,
   },
 ];
 
 const CORE_VALUES = [
   {
-    title: "EMPATHY",
-    description: "Understanding every individual's journey with care.",
+    title: "Empathy",
+    description: "Understanding every person's journey without judgement.",
     surface: "bg-rose-50/75 border-rose-200/70",
   },
   {
-    title: "INTEGRITY",
-    description: "Building trust through honesty and transparency.",
+    title: "Integrity",
+    description: "Being honest, transparent and responsible in everything we do.",
     surface: "bg-sage-50/75 border-sage-200/70",
   },
   {
-    title: "INCLUSIVITY",
-    description: "Making everyone feel welcome.",
+    title: "Inclusivity",
+    description:
+      "Making wellness welcoming to people from different backgrounds and walks of life.",
     surface: "bg-lavender-50/80 border-lavender-200/70",
   },
   {
-    title: "GROWTH",
-    description: "Encouraging continuous learning and development.",
+    title: "Growth",
+    description:
+      "Encouraging learning, self-discovery and continuous improvement.",
     surface: "bg-gold-100/45 border-gold-300/70",
   },
   {
-    title: "COMMUNITY",
-    description: "Growing stronger through meaningful connections.",
+    title: "Community",
+    description:
+      "Creating meaningful connections and supporting one another.",
     surface: "bg-sage-50/75 border-sage-200/70",
   },
   {
-    title: "CONSISTENCY",
-    description: "Valuing small efforts and sustainable habits.",
+    title: "Consistency",
+    description: "Valuing everyday efforts over temporary changes.",
     surface: "bg-beige-100/80 border-beige-300/80",
   },
   {
-    title: "INNOVATION",
-    description: "Finding better and more engaging ways to promote wellness.",
+    title: "Innovation",
+    description:
+      "Finding better and more engaging ways to make wellness accessible.",
     surface: "bg-lavender-50/80 border-lavender-200/70",
   },
   {
-    title: "PURPOSE",
-    description: "Creating experiences that make a meaningful difference.",
+    title: "Purpose",
+    description:
+      "Making every initiative contribute towards a healthier way of living.",
     surface: "bg-rose-50/75 border-rose-200/70",
   },
 ];
@@ -130,12 +176,12 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        eyebrow="About PLUTARA"
-        title="Bringing care back to everyday living."
-        description="PLUTARA brings together fitness, mental wellbeing, nutrition, yoga, mindfulness and personal development in a welcoming space designed around real life."
+        eyebrow="PLUTARA · Wellness Beyond Limits."
+        title="Looking after ourselves should be part of everyday life."
+        description="PLUTARA brings together personalised guidance, wellness programmes and supportive communities so taking care of your mind and body becomes easier to begin and easier to continue."
         anchors={ABOUT_ANCHORS}
-        primaryCta={{ label: "Explore Programmes", href: "/programmes" }}
-        secondaryCta={{ label: "Begin Your Journey", href: "/contact#book-a-session" }}
+        primaryCta={{ label: "Explore Our Programmes", href: "/programmes" }}
+        secondaryCta={{ label: "Get in Touch", href: "/contact" }}
         surface="beige"
       />
 
@@ -143,50 +189,58 @@ export default function AboutPage() {
       <Section
         id="our-story"
         surface="ivory"
-        eyebrow="Our Story"
-        title="A Thought That Grew Into a Purpose."
+        eyebrow="01 · Our Story"
+        title="A better life begins with taking care of yourself."
       >
         <Reveal>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
             <div className="lg:col-span-6 space-y-5 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
               <p>
-                PLUTARA began with a simple thought: what if taking care of
-                ourselves became as important as everything else we do?
-              </p>
-              <p>
-                In our everyday lives, we often get caught up in work, studies,
-                responsibilities and expectations. Somewhere along the way, our
-                own wellbeing takes a back seat.
-              </p>
-              <p>
-                We wanted to create something that brings attention back to what
-                truly matters — our mind, our body and the way we live.
+                Wellness is often something we think about only when life gets
+                difficult. We postpone exercise, ignore our mental wellbeing and
+                keep putting our own needs at the bottom of the list.
               </p>
               <p className="font-display text-2xl italic text-sage-700 py-1">
-                That thought became PLUTARA.
+                PLUTARA was created with a different thought: looking after
+                ourselves should be part of everyday life.
               </p>
               <p>
-                We are building a holistic wellness platform that brings
-                together fitness, mental wellbeing, nutrition, yoga, mindfulness
-                and personal development.
+                We believe that a healthier life is not built through one big
+                change. It comes from the small decisions we make every day —
+                moving our bodies, eating better, managing stress, finding time
+                to relax and developing habits that make us feel good.
               </p>
               <p>
-                From individual wellness journeys to programmes for women,
-                children, students and organisations, our aim is to make
-                wellness more accessible, engaging and part of everyday life.
+                PLUTARA brings these different aspects of wellbeing together
+                through personalised guidance, wellness programmes and
+                supportive communities.
               </p>
               <p>
-                We are at the beginning of this journey, but our purpose is
-                clear: to help people make time for themselves and grow towards
-                healthier, more balanced lives.
+                Whether someone wants to become more active, improve their daily
+                routine, practise mindfulness or simply make time for
+                themselves, we want to make that journey easier to begin and
+                easier to continue.
+              </p>
+              <p>
+                Our approach extends across individuals, families, students,
+                women and organisations. Every person has different needs, and
+                we believe their wellness journey should reflect that.
+              </p>
+              <p>
+                We are not here to define what a perfect lifestyle looks like.
+                We are here to help people discover a healthier version of their
+                own.
+              </p>
+              <p className="pt-2 font-medium text-ink-900">
+                A better life begins with taking care of yourself.
               </p>
             </div>
 
             <div className="lg:col-span-6 lg:sticky lg:top-28">
               <MediaFrame
                 src="/images/hero-sanctuary.jpg"
-                alt="Warm sunlit PLUTARA wellness sanctuary with linen curtains and botanical stems"
-                caption="Mindful habits, movement and daily balance shaped around real life."
+                alt="Sunlit PLUTARA sanctuary with linen curtains, travertine stone and sage branches"
+                caption="Wellness Beyond Limits — small daily decisions that support how you live and feel."
                 aspect="portrait"
                 tone="beige"
               />
@@ -199,42 +253,39 @@ export default function AboutPage() {
       <Section
         id="vision-mission"
         surface="sage"
-        eyebrow="Vision & Mission"
-        title="Where we are going, and how we walk there."
+        eyebrow="02 & 03 · Vision & Mission"
+        title="Empowering everyday wellbeing."
       >
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* 2. OUR VISION */}
           <Reveal className="lg:col-span-5">
             <div
               id="our-vision"
-              className="flex h-full flex-col justify-between rounded-3xl border border-sage-300/60 bg-beige-50/90 p-8 sm:p-10"
+              className="flex h-full flex-col justify-between rounded-3xl border border-sage-300/60 bg-beige-50/95 p-8 sm:p-10"
             >
               <div>
                 <span className="inline-block text-[11px] font-medium uppercase tracking-[0.2em] text-sage-700">
                   Our Vision
                 </span>
-                <h3 className="mt-3 font-display text-3xl sm:text-[2.15rem] font-normal leading-tight text-ink-900">
-                  A Healthier World Begins With Us.
+                <h3 className="mt-3 font-display text-3xl font-normal leading-tight text-ink-900">
+                  A natural part of everyday life.
                 </h3>
                 <div className="mt-5 space-y-4 text-sm sm:text-base leading-relaxed text-ink-600 font-light">
                   <p>
-                    To create a world where holistic wellness is an essential
-                    part of everyday living.
+                    To make holistic wellness a natural part of everyday life,
+                    where people feel empowered to care for their minds, bodies
+                    and overall wellbeing.
                   </p>
                   <p>
-                    We envision communities where people feel empowered to care
-                    for their physical health, mental wellbeing and personal
-                    growth without treating them as separate priorities.
-                  </p>
-                  <p>
-                    We aspire to make wellness accessible to individuals of
-                    different ages, backgrounds and lifestyles.
+                    We aspire to build a world where healthier choices are
+                    easier to make, personal growth is encouraged and wellness
+                    becomes something people experience together.
                   </p>
                 </div>
               </div>
 
               <div className="mt-8 border-t border-beige-300/70 pt-5 text-xs uppercase tracking-[0.16em] text-gold-700">
-                Everyday Living · Accessible Care
+                Empowerment · Shared Growth
               </div>
             </div>
           </Reveal>
@@ -243,23 +294,23 @@ export default function AboutPage() {
           <Reveal delayMs={90} className="lg:col-span-7">
             <div
               id="our-mission"
-              className="h-full rounded-3xl border border-gold-300/70 bg-beige-50/90 p-8 sm:p-10"
+              className="h-full rounded-3xl border border-gold-300/70 bg-beige-50/95 p-8 sm:p-10"
             >
               <span className="inline-block text-[11px] font-medium uppercase tracking-[0.2em] text-gold-700">
                 Our Mission
               </span>
-              <h3 className="mt-3 font-display text-3xl sm:text-[2.15rem] font-normal leading-tight text-ink-900">
-                Making Wellness a Part of Everyday Life.
+              <h3 className="mt-3 font-display text-3xl font-normal leading-tight text-ink-900">
+                Accessible, practical and meaningful experiences.
               </h3>
               <p className="mt-5 text-sm sm:text-base leading-relaxed text-ink-600 font-light">
-                Our mission is to bring different dimensions of wellbeing
-                together through meaningful programmes, personalised guidance
-                and supportive communities.
+                Our mission is to bring different dimensions of wellness
+                together through accessible, practical and meaningful
+                experiences.
               </p>
 
               <div className="mt-6 border-t border-beige-300/70 pt-6">
                 <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-sage-700 mb-4">
-                  We Aim To
+                  We Strive To
                 </span>
                 <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                   {MISSION_AIMS.map((aim) => (
@@ -285,15 +336,15 @@ export default function AboutPage() {
       <Section
         id="what-wellness-means"
         surface="ivory"
-        eyebrow="What Wellness Means to PLUTARA"
-        title="It Is More Than Just Being Fit."
+        eyebrow="04 · What Wellness Means to PLUTARA"
+        title="More than exercise, diet plans or meditation."
       >
         <Reveal>
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-center mb-12">
             <div className="lg:col-span-5">
               <MediaFrame
                 src="/images/pillar-move.jpg"
-                alt="Sunlit movement studio with warm oak flooring and sage limewash wall"
+                alt="Sunlit movement studio representing balanced everyday wellness"
                 aspect="landscape"
                 tone="sage"
               />
@@ -301,23 +352,19 @@ export default function AboutPage() {
 
             <div className="lg:col-span-7 space-y-5 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
               <p>
-                At PLUTARA, wellness is not measured only by how much you
-                exercise or what you eat.
+                We see wellness as more than exercise, diet plans or meditation.
               </p>
               <p>
-                It is also about how you feel when you wake up, how you manage
-                everyday challenges, how you connect with people and how you
-                make time for yourself.
+                It is about having the energy to enjoy your day, the awareness
+                to understand your emotions, the confidence to take care of
+                yourself and the motivation to keep growing.
               </p>
               <p>
-                We see wellness as a connection between physical fitness, mental
-                wellbeing, emotional awareness, nutrition and lifestyle.
-              </p>
-              <p>
-                Because feeling good should be about more than looking good.
+                At PLUTARA, we bring together five important dimensions — and we
+                believe that every small step towards better wellbeing matters.
               </p>
 
-              <blockquote className="mt-6 rounded-2xl border border-gold-300/80 bg-gold-100/45 px-6 py-5 sm:px-8 sm:py-6">
+              <blockquote className="mt-4 rounded-2xl border border-gold-300/80 bg-gold-100/45 px-6 py-5 sm:px-8 sm:py-6">
                 <p className="font-display text-2xl sm:text-3xl italic font-normal text-ink-900">
                   &ldquo;Wellness is not a destination. It is a way of
                   living.&rdquo;
@@ -326,33 +373,55 @@ export default function AboutPage() {
             </div>
           </div>
         </Reveal>
+
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          {WELLNESS_DIMENSIONS.map((dim, idx) => (
+            <Reveal key={dim.title} delayMs={idx * 60}>
+              <article
+                className={`flex h-full flex-col justify-between rounded-2xl border p-6 ${dim.tone}`}
+              >
+                <div>
+                  <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-gold-700">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="mt-2 font-display text-2xl font-normal text-ink-900">
+                    {dim.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-600 font-light">
+                    {dim.description}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
       </Section>
 
       {/* 5. OUR PHILOSOPHY */}
       <Section
         id="philosophy"
         surface="beige"
-        eyebrow="Our Philosophy"
-        title="Progress Over Perfection."
-        subtitle="Five quiet principles that guide every programme, session and community space at PLUTARA."
+        eyebrow="05 · Our Philosophy"
+        title="Five simple beliefs."
+        subtitle="We don't believe in one-size-fits-all wellness. What works for one person may not work for another. That's why our approach is built around five simple beliefs."
       >
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {PHILOSOPHY_PRINCIPLES.map((principle, idx) => (
+          {PHILOSOPHY_BELIEFS.map((belief, idx) => (
             <Reveal
-              key={principle.title}
+              key={belief.title}
               delayMs={idx * 70}
               className={idx === 4 ? "md:col-span-2 lg:col-span-1" : ""}
             >
               <article className="flex h-full flex-col justify-between rounded-2xl border border-beige-300/90 bg-beige-50/90 p-7 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/80">
                 <div>
                   <span className="font-display text-3xl font-light text-gold-700">
-                    {principle.number}
+                    {belief.number}
                   </span>
-                  <h3 className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-sage-700">
-                    {principle.title}
+                  <h3 className="mt-3 font-display text-2xl font-normal text-ink-900">
+                    {belief.title}
                   </h3>
-                  <p className="mt-3 font-display text-2xl font-normal leading-snug text-ink-900">
-                    {principle.description}
+                  <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-ink-600 font-light">
+                    {belief.description}
                   </p>
                 </div>
               </article>
@@ -365,12 +434,12 @@ export default function AboutPage() {
       <Section
         id="founder"
         surface="lavender"
-        eyebrow="Founder's Message"
-        title="A Personal Note From Our Founder."
+        eyebrow="06 · Founder's Message"
+        title="A personal note from Amulya Divakar."
       >
         <Reveal>
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-start rounded-3xl border border-lavender-300/60 bg-beige-50/95 p-7 sm:p-12">
-            {/* Clean Founder Image Placeholder (no generated portrait) */}
+            {/* Clean Founder Image Placeholder */}
             <div className="lg:col-span-5">
               <div className="flex aspect-[4/5] w-full flex-col items-center justify-center rounded-2xl border border-lavender-300/70 bg-lavender-100/60 p-8 text-center">
                 <span className="h-px w-12 bg-gold-500/80 mb-4" />
@@ -386,40 +455,42 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* Founder Letter */}
             <div className="lg:col-span-7 space-y-5 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
               <p>
-                PLUTARA is an idea that means a lot to me because it represents
-                something I genuinely believe in — the importance of taking care
-                of ourselves while growing through life.
+                &ldquo;PLUTARA started with a simple thought: what if taking
+                care of ourselves became as important as everything else we do in
+                life?
               </p>
               <p>
-                I have always felt that personal growth goes beyond academic
-                achievements and professional success. It also comes from
-                understanding ourselves, building healthy habits and learning to
-                find balance.
+                We often spend so much time working towards our goals that we
+                forget to look after the person behind those goals. I believe
+                personal growth is not just about achievements. It is also about
+                our health, our mindset, our relationships and the way we live
+                every day.
               </p>
               <p>
-                I wanted to create a platform that brings different aspects of
-                wellness together and makes them approachable for everyday
-                people.
+                I wanted to create a platform that brings these different
+                aspects of wellbeing together and gives people an opportunity to
+                grow at their own pace.
               </p>
               <p>
-                There is a lot to learn and build, and I see PLUTARA as a
-                journey that will grow through the people, professionals and
-                communities who become a part of it.
+                With PLUTARA, I hope to create a welcoming space where
+                individuals, families and communities can explore healthier
+                habits, find the right guidance and feel supported throughout
+                their journeys.
               </p>
               <p>
-                I hope PLUTARA becomes a space where people feel encouraged to
-                start, supported along the way and proud of their progress.
+                We are at the beginning of something meaningful, and I look
+                forward to building it with people who share this belief.
               </p>
-              <p className="font-display text-xl italic text-ink-900 pt-1">
-                Thank you for being a part of the beginning.
+              <p>Welcome to PLUTARA.</p>
+              <p className="font-display text-2xl italic text-sage-700">
+                Wellness Beyond Limits.&rdquo;
               </p>
 
               <div className="border-t border-beige-300/80 pt-5 mt-6">
                 <div className="font-display text-2xl font-normal text-ink-900">
-                  Amulya Divakar
+                  &mdash; Amulya Divakar
                 </div>
                 <div className="mt-0.5 text-xs uppercase tracking-[0.18em] text-gold-700">
                   Founder &amp; CEO, PLUTARA
@@ -434,49 +505,66 @@ export default function AboutPage() {
       <Section
         id="our-team"
         surface="ivory"
-        eyebrow="Our Team & Mentors"
-        title="Different Expertise. One Shared Purpose."
+        eyebrow="07 · Our Team & Mentors"
+        title="Guidance built around listening and care."
       >
         <Reveal>
-          <div className="max-w-3xl space-y-4 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light mb-12">
-            <p>
-              Wellness brings together different areas of knowledge, and we
-              believe meaningful experiences come from the people who contribute
-              to them.
-            </p>
-            <p>
-              PLUTARA aims to collaborate with fitness trainers, yoga
-              instructors, nutrition professionals, mental health professionals
-              and wellness mentors who share our commitment to responsible and
-              accessible wellbeing.
-            </p>
-            <p>
-              Together, we aim to create programmes that are thoughtful,
-              engaging and centred around individual needs.
-            </p>
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-start mb-12">
+            <div className="lg:col-span-6 space-y-5 text-base sm:text-[17px] leading-relaxed text-ink-700 font-light">
+              <p>
+                Behind every positive change is someone who offers guidance,
+                encouragement or a helping hand.
+              </p>
+              <p>
+                At PLUTARA, we aim to bring together people who are passionate
+                about helping others live healthier and more balanced lives.
+              </p>
+              <p>
+                We believe good guidance begins with listening, understanding
+                individual needs and creating an environment where people feel
+                comfortable learning and growing.
+              </p>
+            </div>
+
+            <div className="lg:col-span-6 rounded-3xl border border-beige-300/85 bg-beige-100/75 p-7 sm:p-9">
+              <span className="block text-[11px] font-medium uppercase tracking-[0.2em] text-gold-700 mb-4">
+                Our Professional Network Includes
+              </span>
+              <ul className="space-y-3 text-sm sm:text-[15px] text-ink-800 font-light">
+                {TEAM_NETWORK.map((item) => (
+                  <li key={item.role} className="flex items-start gap-2.5">
+                    <span
+                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage-700"
+                      aria-hidden="true"
+                    />
+                    <span>{item.role}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4">
-          {TEAM_PLACEHOLDERS.map((slot, idx) => (
-            <Reveal key={slot.role} delayMs={idx * 70}>
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {TEAM_NETWORK.map((slot, idx) => (
+            <Reveal key={slot.role} delayMs={(idx % 3) * 70}>
               <article className="flex h-full flex-col justify-between rounded-2xl border border-beige-300/80 bg-white/80 p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-500/70">
                 <div>
                   <MediaFrame
-                    alt={`${slot.role} Profile Placeholder`}
-                    aspect="portrait"
+                    alt="Practitioner Profile Placeholder"
+                    aspect="landscape"
                     tone={slot.tone}
                   />
                   <div className="mt-5">
                     <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-sage-700">
-                      {slot.role}
+                      Network Discipline
                     </span>
-                    <h3 className="mt-1.5 font-display text-2xl text-ink-900">
-                      [Practitioner Profile]
+                    <h3 className="mt-1.5 font-display text-xl text-ink-900">
+                      {slot.role}
                     </h3>
-                    <p className="mt-2 text-sm text-ink-500 font-light leading-relaxed">
-                      Profile details and practitioner introduction will be
-                      shared here as our collective grows.
+                    <p className="mt-2 text-sm text-ink-500 font-light">
+                      Practitioner profiles will be published here as our
+                      collaborative network launches.
                     </p>
                   </div>
                 </div>
@@ -485,14 +573,19 @@ export default function AboutPage() {
           ))}
         </div>
 
-        <Reveal delayMs={140}>
+        <Reveal delayMs={120}>
           <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-beige-300/80 bg-beige-100/70 px-6 py-5">
             <p className="text-sm text-ink-700 font-light">
-              Are you a wellness professional interested in collaborating with
-              PLUTARA?
+              Interested in collaborating with PLUTARA as a wellness
+              professional?
             </p>
-            <Button href="/contact#partner-with-us" variant="outline" size="sm" withArrow>
-              Connect With Us
+            <Button
+              href="/contact#partner-with-us"
+              variant="outline"
+              size="sm"
+              withArrow
+            >
+              Partner With Us
             </Button>
           </div>
         </Reveal>
@@ -502,9 +595,8 @@ export default function AboutPage() {
       <Section
         id="our-values"
         surface="rose"
-        eyebrow="Our Values"
-        title="What We Stand For."
-        subtitle="The principles that shape every interaction, programme and partnership."
+        eyebrow="08 · Our Values"
+        title="What guides everything we do."
       >
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {CORE_VALUES.map((val, idx) => (
@@ -530,11 +622,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <CtaBanner
-        eyebrow="Explore PLUTARA"
-        title="Begin at a pace that feels right for you."
-        description="Explore our online wellness programmes, guided sessions and 21-day challenges designed around everyday living."
-      />
+      <CtaBanner />
     </>
   );
 }

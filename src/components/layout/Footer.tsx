@@ -16,9 +16,9 @@ export function Footer() {
               PLUTARA
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-beige-200/80 font-light">
-              [Brand positioning placeholder — A sanctuary for integrated,
-              modern holistic wellness connecting mind, movement, nourishment,
-              and community across international life stages.]
+              Wellness Beyond Limits. A holistic wellness platform bringing
+              together physical fitness, mental wellbeing, nutrition, yoga,
+              mindfulness and everyday lifestyle growth.
             </p>
           </div>
 
